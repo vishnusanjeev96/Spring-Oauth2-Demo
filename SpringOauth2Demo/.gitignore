@@ -1,0 +1,7 @@
+# Ignore secret files
+src/.env
+src/application-local.properties
+
+# Root-level files (just in case)
+.env
+application-local.properties
